@@ -1,6 +1,6 @@
 🛡️ **ClamAV Security Center WebUI**
 
-![ClamAV Security Center WebUI Banner](https://via.placeholder.com/1200x400.png/000000/FFFFFF?text=ClamAV+Security+Center+WebUI)
+![ClamAV Security Center WebUI Banner](assets/banner.png)
 
 **Modern Web Interface for ClamAV • Real-Time Scanning • AI Analysis • Performance Graphs • Windows Security–Inspired UI**
 
@@ -13,11 +13,11 @@ This project brings enterprise-grade usability to one of the most trusted open-s
 
 ## 📸 **Screenshots**
 
-![Screenshot 1](https://via.placeholder.com/800x600.png/000000/FFFFFF?text=Screenshot+1)
-![Screenshot 2](https://via.placeholder.com/800x600.png/000000/FFFFFF?text=Screenshot+2)
-![Screenshot 3](https://via.placeholder.com/800x600.png/000000/FFFFFF?text=Screenshot+3)
-![Screenshot 4](https://via.placeholder.com/800x600.png/000000/FFFFFF?text=Screenshot+4)
-![Screenshot 5](https://via.placeholder.com/800x600.png/000000/FFFFFF?text=Screenshot+5)
+![Screenshot 1](screenshots/1.jpeg)
+![Screenshot 2](screenshots/2.jpeg)
+![Screenshot 3](screenshots/3.jpeg)
+![Screenshot 4](screenshots/4.jpeg)
+![Screenshot 5](screenshots/5.jpeg)
 
 ---
 
