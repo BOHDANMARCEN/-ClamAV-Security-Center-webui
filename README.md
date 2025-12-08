@@ -1,215 +1,196 @@
-🛡️ ClamAV Security Center WebUI — a modern, elegant antivirus dashboard with real-time scanning, AI summary, speed graphs, and one-click database updates.
+🛡️ **ClamAV Security Center WebUI**
 
-Modern Web Interface for ClamAV with Real-Time Scanning, AI Analysis & Windows Security-Style UI
+![ClamAV Security Center WebUI Banner](https://via.placeholder.com/1200x400.png/000000/FFFFFF?text=ClamAV+Security+Center+WebUI)
 
-ClamAV Security Center is a fully-featured, modern web interface for the ClamAV antivirus engine.
-It provides a beautiful Windows Defender–inspired design, real-time scanning logs, AI-powered heuristic analysis, performance metrics (files/sec graph), and exportable security reports — all inside a clean and intuitive Gradio-based dashboard.
+**Modern Web Interface for ClamAV • Real-Time Scanning • AI Analysis • Performance Graphs • Windows Security–Inspired UI**
 
-This project transforms the raw ClamAV command-line output into a professional security console suitable for power users, developers, and forensic analysts.
+The **ClamAV Security Center WebUI** transforms the classic ClamAV antivirus into a full-featured, modern security dashboard.
+It provides real-time scanning, interactive results visualization, AI-powered analysis, performance metrics, system statistics, and one-click virus database updates — all inside a polished Windows Security–style dark interface.
 
-✨ Key Features
+This project brings enterprise-grade usability to one of the most trusted open-source antivirus engines.
 
-🔍 Real-Time File & Directory Scanning
+---
 
-Live streaming of clamscan output
+## 📸 **Screenshots**
 
-Progress updates: processed files, elapsed time
+![Screenshot 1](https://via.placeholder.com/800x600.png/000000/FFFFFF?text=Screenshot+1)
+![Screenshot 2](https://via.placeholder.com/800x600.png/000000/FFFFFF?text=Screenshot+2)
+![Screenshot 3](https://via.placeholder.com/800x600.png/000000/FFFFFF?text=Screenshot+3)
+![Screenshot 4](https://via.placeholder.com/800x600.png/000000/FFFFFF?text=Screenshot+4)
+![Screenshot 5](https://via.placeholder.com/800x600.png/000000/FFFFFF?text=Screenshot+5)
 
-Colored status indicators (OK / WARNING / FOUND)
+---
 
-Parseable, structured scan results
+## 🚀 **Features**
 
+### 🔍 Real-Time Scanning
 
-🧠 AI-Enhanced Security Analysis
+* Live streamed output from `clamscan`
+* Progress indicators (processed files, elapsed time)
+* Highlighting of OK, WARNING, and FOUND results
+* Recursive directory scanning support
 
-The system includes a heuristic “AI-style" analysis module that:
+### 🧠 AI-Assisted Analysis
 
-Summarizes scan results in natural language
+* Heuristic inspection of filenames, directories, and anomalies
+* Natural-language summary after each scan
+* Suspicious pattern detection (multi-ext filenames, unusual paths, executables in Downloads, etc.)
+* Exportable detailed AI output in JSON format
 
-Flags suspicious filenames & patterns
+### 📊 Scan Performance Metrics
 
-Highlights high-risk items
+* Automatic speed graph (files per second)
+* Visualization of throughput over time
+* Ideal for analyzing large directory scans or performance tuning
 
-Provides a human-readable security verdict
+### 🔧 Configuration Center
 
+Configure ClamAV behavior directly from the UI:
 
-Example:
+* Scan recursion
+* File size limits
+* Database paths
+* Heuristic analysis toggle
+* Default scan policies
 
-> No threats detected. Your system is safe.
-94 files scanned. Some unusual filenames detected in Downloads.
+### 🔄 Virus Database Management
 
+* One-click `freshclam` execution
+* Real-time update log viewer
+* Database version details and timestamps
 
+### 💾 Exportable Reports
 
-📊 Performance Metrics — Scan Speed Graph
+Export security reports in multiple formats:
 
-After every scan, the app generates a real-time performance graph showing:
+* **JSON** — structured output + AI analysis
+* **TXT** — human-readable summary
 
-Files processed per second
+### 🎨 Modern Windows Security–Style UI
 
-Time-based speed curve
+* Custom dark theme
+* Fluent-style buttons and cards
+* Clean typography & accessibility
+* Layout optimized for clarity and usability
 
-Useful for performance tuning or large directory diagnostics
+---
 
+## 📦 **Project Structure**
 
-💾 Exportable Reports (JSON & TXT)
-
-Generate professional security reports containing:
-
-Parsed scan results
-
-AI/heuristic analysis summary
-
-All findings and metadata
-
-
-🎨 Windows Defender-Style UI (Custom CSS)
-
-A polished, modern interface:
-
-Fluent-style layout
-
-Dark theme
-
-Badge indicators
-
-Clean typography
-
-Smooth shadows and gradients
-
-
-🔄 Database Update Panel (freshclam)
-
-Update ClamAV virus definitions with a single click
-
-View update results in real time
-
-
-
-
-📦 Project Structure
-
+```
 .
-├── app.py                     # Main application (Gradio UI + logic)
-├── style.css                  # Windows Defender–style custom UI (optional external)
-├── ai_analysis.py             # AI heuristic analysis module (optional)
-├── scan_speed_*.png           # Auto-generated scan performance graphs
+├── app.py                     # Main WebUI application
+├── style.css                  # UI styling (optional external file)
+├── ai_analysis.py             # AI heuristic analysis module
+├── scan_speed_*.png           # Auto-generated scan speed graphs
 ├── clamav_report_*.json       # Exported JSON reports
-└── clamav_report_*.txt        # Exported TXT summaries
+└── clamav_report_*.txt        # Exported TXT reports
+```
 
+---
 
+## 🛠 **Installation**
 
-🚀 Installation
+### 1. Install Python dependencies
 
-1. Install Requirements
-
+```
 pip install -r requirements.txt
+```
 
-Minimum required packages:
+Required packages:
 
-gradio
+* `gradio`
+* `matplotlib`
+* `python-dotenv`
 
-matplotlib
+### 2. Install ClamAV
 
-python-dotenv (optional)
+Ensure `clamscan` and `freshclam` are installed on your system.
 
+If not in PATH, set environment variables:
 
-2. Install ClamAV
+```
+CLAMSCAN_EXE=C:\path\to\clamscan.exe
+FRESHCLAM_EXE=C:\path\to\freshclam.exe
+```
 
-Ensure clamscan and freshclam are installed and available in PATH.
+### 3. Start the WebUI
 
-On Windows, you may need to manually define:
-
-set CLAMSCAN_EXE=C:\clamav\clamscan.exe
-set FRESHCLAM_EXE=C:\clamav\freshclam.exe
-
-3. Launch the App
-
+```
 python app.py
+```
 
-4. Open in Browser
+### 4. Open in browser
 
-Visit:
+```
 http://localhost:7860
+```
 
+---
 
+## 🧠 **AI Heuristic Engine**
 
-🧠 AI Heuristic Engine (Overview)
+The AI module performs safe, metadata-only analysis:
 
-The built-in AI module performs non-invasive metadata analysis:
+* Suspicious filenames
+* Deeply nested paths
+* Multiple extensions
+* Unusual patterns
+* Executables in risky directories
 
-Suspicious naming patterns
+No files are opened or modified.
+All analysis is non-invasive and compliant with security practices.
 
-Multi-extension file anomalies
+---
 
-Executables in risky directories (e.g., Downloads)
+## 💡 Why Use This Instead of Raw ClamAV?
 
-Behavioral flags
+| Feature                          | ClamAV CLI | Security Center WebUI |
+| -------------------------------- | ---------- | --------------------- |
+| Real-time streaming UI           | ❌          | ✔                     |
+| Windows Defender–style dashboard | ❌          | ✔                     |
+| AI post-scan analysis            | ❌          | ✔                     |
+| Performance graphs               | ❌          | ✔                     |
+| JSON/TXT export                  | ❌          | ✔                     |
+| Configurable visual interface    | ❌          | ✔                     |
+| Database management panel        | ❌          | ✔                     |
+| Ideal for beginners              | ❌          | ✔ ✔ ✔                 |
 
+---
 
-No file contents are read — analysis is purely metadata-based and fully safe.
+## 📥 **Exportable Reports**
 
+This WebUI generates two types of security reports:
 
-
-📝 Example Output
-
-Scanning: C:\Users\User\Downloads
-Files scanned: 95
-Time: 73.6s
-No infected files found.
-
-AI Summary:
-No threats detected. Your system is safe.
-Some unusual filenames were identified.
-
-Graph example (auto-generated):
-
-scan_speed_20251207_233012.png
-
-
-
-🛠 Exporting Reports
-
-The application supports generating two types of reports:
-
-✔ JSON
+### ✔ JSON Report
 
 Includes:
 
-Parsed scan results
+* Parsed scan structure
+* AI analysis
+* All file results
 
-AI analysis
+### ✔ TXT Summary
 
-Metadata
+Human-readable, formatted antivirus-style summary.
 
+---
 
-✔ TXT
+## 👨‍💻 **Author**
 
-Human-readable formatted report.
+Created by **Bogdan Martsenyuk** — AI tools developer focused on practical machine learning, security automation, and intelligent systems.
 
+---
 
+## 📄 License
 
-🔧 Optional Enhancements
+This interface is open-source.
+ClamAV is licensed under GPLv2.
 
-The architecture allows extending the system with:
+---
 
-Local LLM integration
+## ⭐ Support the Project
 
-File classification heuristics
+If you like this project, consider leaving a ⭐ on GitHub — it helps others discover it.
 
-Directory structure visualization
-
-Threat correlation logic
-
-
-
-
-📜 License
-
-This project uses ClamAV, licensed under GPLv2.
-Your UI layer and AI enhancements may be licensed under your preferred open-source terms.
-
-
-
-👨‍💻 Author
-
-Developed with ❤️ to enhance ClamAV usability and bring modern security UX to open-source antivirus tooling.
+---
